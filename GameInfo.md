@@ -1,0 +1,10 @@
+## Properties
+
+| Properties       | Returns | Description                                                                                | Read Only? |
+|------------------|---------|--------------------------------------------------------------------------------------------|------------|
+| RedScore         | Integer | The red team's score                                                                       | No         |
+| BlueScore        | Integer | The blue team's score                                                                      | No         |
+| GameTime         | Integer | The game time in hundredths of a second                                                    | No         |
+| Period           | Integer | The period. 0 = warmup, 1-3 = normal periods. 4+ = overtime                                | No         |
+| IntermissionTime | Integer | The amount of time in hundredths of a second before the next period starts                 | No         |
+| StopTime         | Integer | The amount of time in hundredths of a second before the next faceoff starts (after a goal) | No         |
