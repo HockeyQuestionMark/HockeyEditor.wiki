@@ -1,5 +1,3 @@
-# HQMVector
-
 Vectors are used to explain object's position, velocity, etc.
 
 For positions, values range on the ice from:
