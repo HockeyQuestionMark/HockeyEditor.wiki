@@ -1,6 +1,6 @@
 ## Properties
 
-| Properties         | Returns                                                                        | Description                                 | Read Only? |
+| Property         | Returns                                                                        | Description                                 | Read Only? |
 |--------------------|--------------------------------------------------------------------------------|---------------------------------------------|------------|
 | Position           | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The position of the puck                    | No         |
 | Velocity           | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The velocity of the puck                    | No         |
