@@ -15,4 +15,6 @@
 
 The above properties are not read only and CAN be modified by anyone but the changes will only be visible on the client. If the host moves the nets, they will not change visually on the clients and the puck will pass through the net.
 
+The positions are taken from looking directly at the goals. For example, the LeftBackBottom post for both the nets are on different sides of the ice.
+
 # RedDefaultPositions, BlueDefaultPositions
