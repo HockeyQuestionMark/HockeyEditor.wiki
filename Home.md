@@ -9,7 +9,7 @@ Instructions:
 Build HockeyEditor .dll
 Add to your project
 
-Always call MemoryEditor.Init() before using any library calls
+Always call [MemoryEditor](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/MemoryEditor).Init() before using any library calls
 
 Contact: 
 samhaliburton@gmail.com
