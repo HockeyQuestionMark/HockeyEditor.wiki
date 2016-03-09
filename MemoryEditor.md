@@ -1,5 +1,3 @@
-# MemoryEditor
-
 ## Methods
 
 | Method | Returns | Parameters                                                   | Description                                                                              |
