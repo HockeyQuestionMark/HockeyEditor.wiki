@@ -1,10 +1,7 @@
 # HQMTeam
 
 ```
-C = 0
-LD = 1
-RD = 2
-LW = 3
-RW = 4
-G = 5
+NoTeam = -1,
+Red = 0,
+Blue = 1
 ```
