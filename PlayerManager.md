@@ -8,6 +8,6 @@
 
 ## Methods
 
-| Method            | Returns                                                                  | Parameters                                        | Description                       |
-|-------------------|--------------------------------------------------------------------------|---------------------------------------------------|-----------------------------------|
-| GetPlayerFromName(string name) | [Player](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/Player) |string name: The name of the player to search for | Attempts to find a player by name |
+| Method            				| Returns                                                                  | Parameters                                        	| Description                       |
+|-----------------------------------|--------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------|
+| GetPlayerFromName(string name)	| [Player](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/Player) |string name: The name of the player to search for	| Attempts to find a player by name |
