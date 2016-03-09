@@ -12,3 +12,5 @@
 The above properties are not read only but can only be modified by the host of the server.
 
 The times are in hundredths of a second meaning 1 = 100. A period lasts for 5 minutes which is 5 x 60 x 100 = 30000.
+
+Intermission lasts for 20 seconds which is 20 x 100 = 2000.
