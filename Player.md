@@ -1,5 +1,3 @@
-# Player
-
 ## Properties
 
 |Property	|Returns|Description                                       	|Read Only?	|
