@@ -4,6 +4,7 @@ Vectors are used to explain object's position, velocity, etc.
 
 For positions, values range on the ice from:
 * X: 0 to 30
+* Y: 0+ (Above the ice)
 * Z: 0 to 61
 
 ## Constructor
