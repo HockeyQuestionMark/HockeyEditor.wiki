@@ -22,6 +22,6 @@ The positions are taken from looking directly at the goals. For example, the Lef
 | Method                                                                                                | Returns | Parameters                                                                                                          | Description                                  |
 |-------------------------------------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
 | Reset()                                                                                               | void    |                                                                                                                     | Reset the net to its default position        |
-| Translate([HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation) |         | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation: the vector to translate | Translates the whole net by the given vector |
+| Translate([HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation) | void    | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation: the vector to translate | Translates the whole net by the given vector |
 
 # RedDefaultPositions, BlueDefaultPositions
