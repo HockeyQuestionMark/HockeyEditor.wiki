@@ -25,3 +25,16 @@ The positions are taken from looking directly at the goals. For example, the Lef
 | Translate([HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation) | void    | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation: the vector to translate | Translates the whole net by the given vector |
 
 # RedDefaultPositions, BlueDefaultPositions
+
+## Constants
+
+| Name               | Type                                                                           | Description                                          |
+|--------------------|--------------------------------------------------------------------------------|------------------------------------------------------|
+| RIGHT_FRONT_BOTTOM | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the right front bottom post |
+| LEFT_FRONT_BOTTOM  | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the left front bottom post  |
+| LEFT_BACK_BOTTOM   | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the left back bottom post   |
+| RIGHT_BACK_BOTTOM  | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the right back bottom post  |
+| RIGHT_FRONT_TOP    | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the right front top post    |
+| LEFT_FRONT_TOP     | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the left front top post     |
+| LEFT_BACK_TOP      | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the left back top post      |
+| RIGHT_BACK_TOP     | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | The default position for the right back top post     |
