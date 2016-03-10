@@ -15,7 +15,7 @@ Creates a new vector with given x, y, z components.
 * Y
 * Z
 
-## Static Variables
+## Static Constant Variables
 
 | Name    | Returns                                                                        | Description                                                                       |
 |---------|--------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
