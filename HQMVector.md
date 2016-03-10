@@ -15,6 +15,14 @@ Creates a new vector with given x, y, z components.
 * Y
 * Z
 
+## Static Variables
+
+| Name    | Returns                                                                        | Description                                                                       |
+|---------|--------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Zero    | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | A HQMVector with all components set to 0.                                         |
+| Centre  | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | A HQMVector set to the centre of the ice                                          |
+| RedNet  | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | A HQMVector set to the centre of the goal line in the red net (default position)  |
+| BlueNet | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) | A HQMVector set to the centre of the goal line in the blue net (default position) |
 ## Properties
 
 |Property    |Returns    |Description                           |Read Only?|
