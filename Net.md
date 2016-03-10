@@ -17,4 +17,11 @@ The above properties are not read only and CAN be modified by anyone but the cha
 
 The positions are taken from looking directly at the goals. For example, the LeftBackBottom post for both the nets are on different sides of the ice.
 
+## Methods
+
+| Method                                                                                                | Returns | Parameters                                                                                                          | Description                                  |
+|-------------------------------------------------------------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
+| Reset()                                                                                               | void    |                                                                                                                     | Reset the net to its default position        |
+| Translate([HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation) |         | [HQMVector](https://github.com/HockeyQuestionMark/HockeyEditor/wiki/HQMVector) translation: the vector to translate | Translates the whole net by the given vector |
+
 # RedDefaultPositions, BlueDefaultPositions
